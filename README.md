@@ -1,5 +1,13 @@
 # Alder Grove Schools
 
+> **Portfolio demo:** fictional institution, not an operating school.
+
+[Live project](https://alder-grove-schools.vercel.app)
+
+![alder-grove-schools public interface](docs/portfolio/alder-grove-schools-portfolio-2026-12-29.jpg)
+
+*Public interface captured 29 December 2026.*
+
 **A standalone fictional school website concept built by TGG HUB.**
 
 Alder Grove Schools is a portfolio demonstration showing how a school website can present its educational approach, learning stages, school life, admissions information and editorial content through a responsive multi-page experience.
